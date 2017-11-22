@@ -6,7 +6,7 @@ Get to any desired directory and clone the repo:
     git clone https://github.com/EagleKnights/EK_AutoNOMOS.git -b master
 
 # Gazebo setup
-First, check the version of gazebo
+First, verify that gazebo is version 5.x.x or above:
 
     gazebo --version
 
