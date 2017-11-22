@@ -1,9 +1,12 @@
+# Execute the simulation
+
 Execute the following command
 
     roslaunch autonomos_gazebo empty_autonomous.launch
 
 A new gazebo window should open with the car at the world origin.
 
+# Topics
 Get the topics:
 
     rostopic list
@@ -13,6 +16,7 @@ There are many topics, the most relevant topics for the simulation are:
 * /AutoNOMOS_mini/manual_control/velocity  - Publish to this topic the desired velocity
 * /tf                                      - Topic to get the poses of the model and links
 
+# Services
 Get the services:
 
     rosservice list
@@ -23,6 +27,7 @@ Some useful services are:
 * /gazebo/get_model_state
 * /gazebo/get_link_state
 
+# Simulation Poses
 To get the pose of the model:
 
     rosrun tf tf_echo /ground_plane /AutoNOMOS_mini
