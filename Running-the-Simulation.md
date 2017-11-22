@@ -1,5 +1,9 @@
 # Execute the simulation
 
+At the AutoNOMOS_simulation directory:
+
+    source devel/setup.bash
+
 Execute the following command
 
     roslaunch autonomos_gazebo empty_autonomous.launch
