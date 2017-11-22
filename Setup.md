@@ -26,6 +26,8 @@ Now, copy the AutoNOMOS model to the gazebo database models
 To check that gazebo can use the model, open gazebo and try to insert the AutoNOMOS_mini model.
 
 # Plugin setup
+The plugin is a library that enables communication between ROS nodes and Gazebo
+
 Go into the Gazebo_plugin/ directory, make a new directory called build and compile the plugin
 
     mkdir build
@@ -36,6 +38,7 @@ Go into the Gazebo_plugin/ directory, make a new directory called build and comp
 Add the following line to ~/.bashrc (replace /PATH/TO/PROJECT)
 
     export LD_LIBRARY_PATH=${LD_LIBRARY_PATH}:/PATH/TO/PROJECT/Gazebo_plugin/build
+    source ~/.bashrc
 
 # ROS setup
 Go into the AutoNOMOS_simulation directory and compile the project (it might take a while)
