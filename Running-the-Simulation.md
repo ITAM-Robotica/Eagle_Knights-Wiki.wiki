@@ -1,0 +1,34 @@
+Execute the following command
+
+    roslaunch autonomos_gazebo empty_autonomous.launch
+
+A new gazebo window should open with the car at the world origin.
+
+Get the topics:
+
+    rostopic list
+
+There are many topics, the most relevant topics for the simulation are:
+* /AutoNOMOS_mini/manual_control/steering  - Publish to this topic the desired steering angle
+* /AutoNOMOS_mini/manual_control/velocity  - Publish to this topic the desired velocity
+* /tf                                      - Topic to get the poses of the model and links
+
+Get the services:
+
+    rosservice list
+ 
+Some useful services are:
+* /gazebo/reset_simulation
+* /gazebo/reset_world
+* /gazebo/get_model_state
+* /gazebo/get_link_state
+
+To get the pose of the model:
+
+    rosrun tf tf_echo /ground_plane /AutoNOMOS_mini
+
+To get the steering angle:
+    rosrun tf tf_echo/AutoNOMOS_mini /steer_link
+
+
+
