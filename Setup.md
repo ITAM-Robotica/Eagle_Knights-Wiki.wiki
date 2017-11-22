@@ -9,10 +9,39 @@ Get to any desired directory and clone the repo:
 First, check the version of gazebo
 
     gazebo --version
+
 Then, open gazebo. If this is the first time gazebo is opening, this could take a while
 
     gazebo
+
 Close gazebo. Now, check if gazebo can open with ROS
 
     roscore
     rosrun gazebo_ros gazebo
+
+Now, copy the AutoNOMOS model to the gazebo database models
+
+    cp -r PATH/TO/REPO/src/autonomos_gazebo/models/AutoNOMOS_mini/ ~/.gazebo/models/
+
+To check that gazebo can use the model, open gazebo and try to insert the AutoNOMOS_mini model.
+
+# Plugin setup
+Go into the Gazebo_plugin/ directory, make a new directory called build and compile the plugin
+
+    mkdir build
+    cd build
+    cmake ../
+    make 
+
+Add the following line to ~/.bashrc (replace /PATH/TO/PROJECT)
+
+    export LD_LIBRARY_PATH=${LD_LIBRARY_PATH}:/PATH/TO/PROJECT/Gazebo_plugin/build
+
+# ROS setup
+Go into the AutoNOMOS_simulation directory and compile the project (it might take a while)
+ 
+    catkin_make
+
+
+    
+
