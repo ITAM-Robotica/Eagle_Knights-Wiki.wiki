@@ -16,8 +16,8 @@ Get the topics:
     rostopic list
 
 There are many topics, the most relevant topics for the simulation are:
-* /AutoNOMOS_mini/manual_control/steering  - Publish to this topic the desired steering angle
-* /AutoNOMOS_mini/manual_control/velocity  - Publish to this topic the desired velocity
+* /AutoNOMOS_mini/manual_control/steering  - std_msgs/Float32 - Publish to this topic the desired steering angle
+* /AutoNOMOS_mini/manual_control/velocity  - std_msgs/Float32 - Publish to this topic the desired velocity
 * /tf                                      - Topic to get the poses of the model and links
 
 # Services
@@ -38,6 +38,15 @@ To get the pose of the model:
 
 To get the steering angle:
     rosrun tf tf_echo/AutoNOMOS_mini /steer_link
+
+# Test AutoNOMOS_mini controls
+To test the steering angle use:
+
+    rostopic pub /AutoNOMOS_mini/manual_control/steering /std_msgs/Float32 '{data: _value_}'
+
+To test the velocity use:
+
+    rostopic pub /AutoNOMOS_mini/manual_control/velocity /std_msgs/Float32 '{data: _value_}'
 
 
 
