@@ -42,11 +42,11 @@ To get the steering angle:
 # Test AutoNOMOS_mini controls
 To test the steering angle use:
 
-    rostopic pub /AutoNOMOS_mini/manual_control/steering /std_msgs/Float32 '{data: _value_}'
+    rostopic pub /AutoNOMOS_mini/manual_control/steering /std_msgs/Float32 '{data: VALUE}'
 
 To test the velocity use:
 
-    rostopic pub /AutoNOMOS_mini/manual_control/velocity /std_msgs/Float32 '{data: _value_}'
+    rostopic pub /AutoNOMOS_mini/manual_control/velocity /std_msgs/Float32 '{data: VALUE}'
 
 
 
