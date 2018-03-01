@@ -8,7 +8,9 @@
 
 [[Simulation|Running the Simulation]]
 
-[[autonomos_gazebo|autonomos-gazebo]]
+[[Autonomos Gazebo|autonomos-gazebo]]
+
+[[Gazebo Plugin|gazebo plugin]]
 
 # Other
 
