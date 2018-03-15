@@ -35,7 +35,7 @@ Go into the Gazebo_plugin/ directory, make a new directory called build and comp
     cmake ../
     make 
 
-Add the following line to ~/.bashrc (replace /PATH/TO/PROJECT)
+Add the following line at the end of ~/.bashrc (replace /PATH/TO/PROJECT)
 
     export LD_LIBRARY_PATH=${LD_LIBRARY_PATH}:/PATH/TO/PROJECT/Gazebo_plugin/build
     source ~/.bashrc
@@ -45,6 +45,10 @@ Go into the AutoNOMOS_simulation directory and compile the project (it might tak
  
     catkin_make
 
+After compilation completes, you have to tell gazebo where to find the models. Add the following line at the end of ~/.bashrc (replace /PATH/TO/PROJECT)
 
+ 
+    GAZEBO_MODEL_PATH=/PATH/TO/PROJECT/AutoNOMOS/src/autonomos_gazebo/models
+    source ~/.bashrc
     
 
