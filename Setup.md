@@ -19,11 +19,6 @@ Close gazebo. Now, check if gazebo can open with ROS
     roscore
     rosrun gazebo_ros gazebo
 
-Now, copy the AutoNOMOS model to the gazebo database models
-
-    cp -r PATH/TO/REPO/src/autonomos_gazebo/models/AutoNOMOS_mini/ ~/.gazebo/models/
-
-To check that gazebo can use the model, open gazebo and try to insert the AutoNOMOS_mini model.
 
 # Plugin setup
 The plugin is a library that enables communication between ROS nodes and Gazebo
