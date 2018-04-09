@@ -23,13 +23,6 @@ Close gazebo. Now, check if gazebo can open with ROS
 # Plugin setup
 The plugin is a library that enables communication between ROS nodes and Gazebo
 
-Go into the Gazebo_plugin/ directory, make a new directory called build and compile the plugin
-
-    mkdir build
-    cd build
-    cmake ../
-    make 
-
 Execute the installation script (make it executable first):
 
     chmod +x install.sh 
