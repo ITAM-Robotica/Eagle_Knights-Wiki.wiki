@@ -30,20 +30,13 @@ Go into the Gazebo_plugin/ directory, make a new directory called build and comp
     cmake ../
     make 
 
-Add the following line at the end of ~/.bashrc (replace /PATH/TO/PROJECT)
+Execute the installation script (make it executable first):
 
-    export LD_LIBRARY_PATH=${LD_LIBRARY_PATH}:/PATH/TO/PROJECT/Gazebo_plugin/build
-    source ~/.bashrc
+    chmod +x install.sh 
+    ./install.sh
 
-# ROS setup
-Go into the AutoNOMOS_simulation directory and compile the project (it might take a while)
- 
-    catkin_make
 
-After compilation completes, you have to tell gazebo where to find the models. Add the following line at the end of ~/.bashrc (replace /PATH/TO/PROJECT)
-
- 
-    export GAZEBO_MODEL_PATH=/PATH/TO/PROJECT/AutoNOMOS/src/autonomos_gazebo_simulation/models
-    source ~/.bashrc
+# ROS
+Go into autonomos_gazebo_simulation/launch/ dir and open any of the launchfile examples. Copy the file in your own ros project and start using the simulator.
     
 
