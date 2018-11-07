@@ -1,0 +1,22 @@
+# Autonomos - Gazebo Package
+The normal process for using the simulation involves having env variables that point to the shared libraries in the users workspace. It might be the case that a system-wide installation is needed (multiple users want to use the simulation) or that a single user wants to use the simulation in multiple machines (using a network file system for example). **ONLY** in these and similar cases, use the following:
+
+Instead of using the install.sh script, use the following command (might need administrator privilages):
+
+```
+catkin_make install -DCMAKE_INSTALL_PREFIX=/PATH/TO/INSTALL/
+```
+
+Where /PATH/TO/INSTALL/ would usually be /opt/ros/DISTRO/ but check the actual path before attempting to install.
+
+After the compilation and installation succeds, add the following variables to the global bashrc (usually /etc/bashrc):
+
+```
+export GAZEBO_PLUGIN_PATH=/PATH/TO/INSTALL/lib/
+export GAZEBO_MODEL_PATH=/PATH/TO/INSTALL/share/models/
+export GAZEBO_RESOURCE_PATH=/PATH/TO/INSTALL/share/worlds/
+```
+
+After adding those lines, either source de file or open a new terminal and check that all works.
+
+
