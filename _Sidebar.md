@@ -12,6 +12,8 @@
 
 [[Gazebo Plugin|gazebo plugin]]
 
+[[Custom Installation| installation]]
+
 # Other
 
 [[GIT|Git]]
