@@ -12,11 +12,13 @@ Where /PATH/TO/INSTALL/ would usually be /opt/ros/DISTRO/ but check the actual p
 After the compilation and installation succeds, add the following variables to the global bashrc (usually /etc/bashrc):
 
 ```
-export GAZEBO_PLUGIN_PATH=/PATH/TO/INSTALL/lib/
-export GAZEBO_MODEL_PATH=/PATH/TO/INSTALL/share/models/
-export GAZEBO_RESOURCE_PATH=/PATH/TO/INSTALL/share/worlds/
+source /usr/share/gazebo/setup.sh
+
+export GAZEBO_PLUGIN_PATH=/opt/ros/kinetic/ros_catkin_ws/lib/:${GAZEBO_PLUGIN_PATH}
+export GAZEBO_MODEL_PATH=/opt/ros/kinetic/ros_catkin_ws/share/models/:${GAZEBO_MODEL_PATH}
+export GAZEBO_RESOURCE_PATH=/opt/ros/kinetic/ros_catkin_ws/share/worlds/:${GAZEBO_RESOURCE_PATH}
 ```
 
-After adding those lines, either source de file or open a new terminal and check that all works.
+After adding those lines, either source the file or open a new terminal and check that all works.
 
 
