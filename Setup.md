@@ -1,9 +1,9 @@
-The repo where the files are saved is EagleKnights/EK_AutoNOMOS
+The repo where the files are saved is EagleKnights/EK_AutoNOMOS_Sim
 
 # Copy the repo
 Get to any desired directory and clone the repo:
 
-    git clone https://github.com/EagleKnights/EK_AutoNOMOS.git -b master
+    git clone https://github.com/EagleKnights/EK_AutoNOMOS_Sim.git -b master
 
 # Gazebo setup
 First, verify that gazebo is version 5.x.x or above:
