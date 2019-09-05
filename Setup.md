@@ -19,7 +19,7 @@ Then, open gazebo. If this is the first time gazebo is opening, this could take 
 
 When running the simulation, the following error message is shown:
 
-    \[Err\] \[REST.cc:205\] Error in REST request
+    [Err] [REST.cc:205] Error in REST request
     
     libcurl: (6) Cound not resolve host: api.ignitionfuel.org
 
