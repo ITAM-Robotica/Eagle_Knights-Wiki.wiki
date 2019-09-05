@@ -18,6 +18,7 @@ Then, open gazebo. If this is the first time gazebo is opening, this could take 
 **For Gazebo 9 on Ubuntu 18:**
 
 When running the simulation, the following error message is shown:
+
     \[Err\] \[REST.cc:205\] Error in REST request
     
     libcurl: (6) Cound not resolve host: api.ignitionfuel.org
