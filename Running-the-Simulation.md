@@ -16,10 +16,10 @@ Get the topics:
     rostopic list
 
 There are many topics, the most relevant topics for the simulation are:
-* /AutoNOMOS_mini/manual_control/steering  - std_msgs/Float32 - Publish to this topic the desired steering angle
-* /AutoNOMOS_mini/manual_control/velocity  - std_msgs/Float32 - Publish to this topic the desired velocity
-* /tf                                      - Topic to get the poses of the model and links
-* /AutoNOMOS_simulation/real_pose	       - geometry_msgs/Pose2D - The actual pose of the robot, should only be used for comparing results.
+* `/AutoNOMOS_mini/manual_control/steering`  - std_msgs/Float32 - Publish to this topic the desired steering angle
+* `/AutoNOMOS_mini/manual_control/speed`  - std_msgs/Float32 - Publish to this topic the desired speed
+* `/tf`                                      - Topic to get the poses of the model and links
+* `/AutoNOMOS_simulation/real_pose`	       - geometry_msgs/Pose2D - The actual pose of the robot, should only be used for comparing results.
 
 # Services
 Get the services:
@@ -27,10 +27,10 @@ Get the services:
     rosservice list
  
 Some useful services are:
-* /gazebo/reset_simulation
-* /gazebo/reset_world
-* /gazebo/get_model_state
-* /gazebo/get_link_state
+* `/gazebo/reset_simulation`
+* `/gazebo/reset_world`
+* `/gazebo/get_model_state`
+* `/gazebo/get_link_state`
 
 # Simulation Poses
 To get the pose of the model:
@@ -38,6 +38,7 @@ To get the pose of the model:
     rosrun tf tf_echo /ground_plane /AutoNOMOS_mini
 
 To get the steering angle:
+
     rosrun tf tf_echo/AutoNOMOS_mini /steer_link
 
 # Test AutoNOMOS_mini controls
@@ -48,6 +49,3 @@ To test the steering angle use:
 To test the velocity use:
 
     rostopic pub /AutoNOMOS_mini/manual_control/velocity /std_msgs/Float32 '{data: VALUE}'
-
-
-
