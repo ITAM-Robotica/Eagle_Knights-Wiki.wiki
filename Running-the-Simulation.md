@@ -16,10 +16,10 @@ Get the topics:
     rostopic list
 
 There are many topics, the most relevant topics for the simulation are:
-* `/AutoNOMOS_mini/manual_control/steering 
+* `/AutoNOMOS_mini/manual_control/steering` 
   * Type: `std_msgs/Int16`
   * Publish to this topic the desired steering angle
-* `/AutoNOMOS_mini/manual_control/speed
+* `/AutoNOMOS_mini/manual_control/speed`
   * Type: `std_msgs/Int16`
   * Publish to this topic the desired speed
 * `/tf`                                      
