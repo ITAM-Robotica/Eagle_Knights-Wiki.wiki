@@ -48,4 +48,4 @@ To test the steering angle use:
 
 To test the velocity use:
 
-    rostopic pub /AutoNOMOS_mini/manual_control/velocity /std_msgs/Float32 '{data: VALUE}'
+    rostopic pub /AutoNOMOS_mini/manual_control/speed /std_msgs/Float32 '{data: VALUE}'
