@@ -16,10 +16,19 @@ Get the topics:
     rostopic list
 
 There are many topics, the most relevant topics for the simulation are:
-* `/AutoNOMOS_mini/manual_control/steering`  - std_msgs/Float32 - Publish to this topic the desired steering angle
-* `/AutoNOMOS_mini/manual_control/speed`  - std_msgs/Float32 - Publish to this topic the desired speed
-* `/tf`                                      - Topic to get the poses of the model and links
-* `/AutoNOMOS_simulation/real_pose`	       - geometry_msgs/Pose2D - The actual pose of the robot, should only be used for comparing results.
+* `/AutoNOMOS_mini/manual_control/steering
+** Type: `std_msgs/Int16`
+** Publish to this topic the desired steering angle
+* `/AutoNOMOS_mini/manual_control/speed
+** Type: `std_msgs/Int16`
+** Publish to this topic the desired speed
+* `/tf`                                      
+** Topic to get the poses of the model and links
+* `/AutoNOMOS_simulation/real_pose_from_gazebo`
+** Type: `geometry_msgs/Pose2D`
+** The actual pose of the robot, should only be used for comparing results.
+* `/AutoNOMOS_mini/imu - '
+** Type `sensor_msgs/Imu`
 
 # Services
 Get the services:
