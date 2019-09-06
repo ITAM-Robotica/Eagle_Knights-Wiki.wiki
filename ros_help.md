@@ -3,9 +3,6 @@ Several tutorials are available at the [ROS Wiki](https://wiki.ros.org/) that ar
 * [Creating a workspace for catkin](https://wiki.ros.org/catkin/Tutorials/create_a_workspace)
 * [Creating a ROS package](https://wiki.ros.org/ROS/Tutorials/CreatingPackage)
 
-# ROS Cheat Sheet
-[Here](https://github.com/garygra/ROS_cheat_sheet/raw/master/main.pdf) is a ROS Cheat Sheet available for download.
-
 # ROS Basic Commands
 
 * roscore
@@ -14,4 +11,11 @@ Several tutorials are available at the [ROS Wiki](https://wiki.ros.org/) that ar
 * rostopic 
 * rosservice
 * roslaunch
+
+***
+
+# ROS Cheat Sheet
+[Here](https://github.com/garygra/ROS_cheat_sheet/raw/master/main.pdf) is a ROS Cheat Sheet available for download.
+
+
 
