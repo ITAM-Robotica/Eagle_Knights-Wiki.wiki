@@ -4,9 +4,9 @@
 
 # AutoNOMOS Simulation
 
-[[Basic Setup|Setup]]
+[[Single-User Setup|Setup]]
 
-[[Custom Installation| installation]]
+[[System-Wide Installation| installation]]
 
 [[Simulation|Running the Simulation]]
 
@@ -18,5 +18,5 @@
 
 [[GIT|Git]]
 
-[[ROS Cheat Sheet | ros_cheat_sheet]]
+[[ROS Cheat Sheet | ros_help]]
 
