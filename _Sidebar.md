@@ -4,15 +4,15 @@
 
 # AutoNOMOS Simulation
 
-[[Setup|Setup]]
+[[Basic Setup|Setup]]
+
+[[Custom Installation| installation]]
 
 [[Simulation|Running the Simulation]]
 
 [[Autonomos Gazebo|autonomos-gazebo]]
 
 [[Gazebo Plugin|gazebo plugin]]
-
-[[Custom Installation| installation]]
 
 # Other
 
