@@ -1,6 +1,7 @@
 # ROS Quick Help
 Several tutorials are available at the [ROS Wiki](https://wiki.ros.org/) that are useful. Some essential ones include:
 * [Creating a workspace for catkin](https://wiki.ros.org/catkin/Tutorials/create_a_workspace)
+* [Using a workspace](https://wiki.ros.org/catkin/Tutorials/using_a_workspace)
 * [Creating a ROS package](https://wiki.ros.org/ROS/Tutorials/CreatingPackage)
 
 # ROS Basic Commands
