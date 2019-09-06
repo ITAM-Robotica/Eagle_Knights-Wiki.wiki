@@ -3,6 +3,7 @@ Several tutorials are available at the [ROS Wiki](https://wiki.ros.org/) that ar
 * [Creating a workspace for catkin](https://wiki.ros.org/catkin/Tutorials/create_a_workspace)
 * [Using a workspace](https://wiki.ros.org/catkin/Tutorials/using_a_workspace)
 * [Creating a ROS package](https://wiki.ros.org/ROS/Tutorials/CreatingPackage)
+* [Building packages](http://wiki.ros.org/ROS/Tutorials/BuildingPackages)
 
 # ROS Basic Commands
 
