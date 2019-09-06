@@ -14,9 +14,9 @@
 
 [[Gazebo Plugin|gazebo plugin]]
 
-# Other
+# Help on:
 
 [[GIT|Git]]
 
-[[ROS Cheat Sheet | ros_help]]
+[[ROS| ros_help]]
 
