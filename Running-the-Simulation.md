@@ -6,7 +6,7 @@ At the AutoNOMOS_simulation directory:
 
 Execute the following command
 
-    roslaunch autonomos_gazebo empty_autonomous.launch
+    roslaunch autonomos_gazebo_simulation empty_autonomous.launch
 
 A new gazebo window should open with the car at the world origin.
 
