@@ -25,7 +25,7 @@ There are many topics, the most relevant topics for the simulation are:
 * `/AutoNOMOS_mini/real_pose_from_gazebo`
   * Type: `geometry_msgs/Pose2D`
   * The actual pose of the robot, should only be used for comparing results.
-* `/AutoNOMOS_mini/imu - '
+* `/AutoNOMOS_mini/imu`
   * Type `sensor_msgs/Imu`
 
 # Services
