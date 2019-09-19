@@ -4,6 +4,7 @@ Several tutorials are available at the [ROS Wiki](https://wiki.ros.org/) that ar
 * [Using a workspace](https://wiki.ros.org/catkin/Tutorials/using_a_workspace)
 * [Creating a ROS package](https://wiki.ros.org/ROS/Tutorials/CreatingPackage)
 * [Building packages](http://wiki.ros.org/ROS/Tutorials/BuildingPackages)
+* [Writing a publisher and subscriber in C++](http://wiki.ros.org/ROS/Tutorials/WritingPublisherSubscriber%28c%2B%2B%29)
 
 # ROS Basic Commands
 
