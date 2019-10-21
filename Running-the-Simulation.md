@@ -47,7 +47,7 @@ To get the pose of the model:
 # Test AutoNOMOS_mini controls
 To test the steering angle use:
 
-    rostopic pub /AutoNOMOS_mini/manual_control/steering /std_msgs/Int16 '{data: VALUE}'
+    rostopic pub /AutoNOMOS_mini/manual_control/steering std_msgs/Int16 '{data: VALUE}'
 
 To test the speed use (negative VALUE moves the car forward, try speeds in the range [-500,-50]):
 
