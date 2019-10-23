@@ -12,6 +12,7 @@ Several tutorials are available at the [ROS Wiki](https://wiki.ros.org/) that ar
 * rosrun
 * rosnode
 * rostopic 
+** [YAML syntax](https://wiki.ros.org/ROS/YAMLCommandLine)
 * rosservice
 * roslaunch
 
