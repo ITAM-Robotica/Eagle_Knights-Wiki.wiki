@@ -53,3 +53,8 @@ To test the speed use (negative VALUE moves the car forward, try speeds in the r
 
     rostopic pub /AutoNOMOS_mini/manual_control/speed std_msgs/Int16 '{data: VALUE}'
 
+Publishing a pose. 
+
+    rostopic pub /Path/To/Pose/Topic geomry_msgs/Pose2D '{x: VALUE_X, y: VALUE_Y, theta: VALUE_THETA}'
+
+
