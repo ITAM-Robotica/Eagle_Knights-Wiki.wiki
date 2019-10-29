@@ -55,6 +55,6 @@ To test the speed use (negative VALUE moves the car forward, try speeds in the r
 
 Publishing a pose. 
 
-    rostopic pub /Path/To/Pose/Topic geomry_msgs/Pose2D '{x: VALUE_X, y: VALUE_Y, theta: VALUE_THETA}'
+    rostopic pub /Path/To/Pose/Topic geometry_msgs/Pose2D '{x: VALUE_X, y: VALUE_Y, theta: VALUE_THETA}'
 
 
