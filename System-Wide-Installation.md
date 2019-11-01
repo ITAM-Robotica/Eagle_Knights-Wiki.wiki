@@ -1,7 +1,7 @@
-# System-wide Installation of EKAutoNOMOS_Sym
+# System-Wide Installation of EKAutoNOMOS_Sym
 The normal process for using the simulation involves having env variables that point to the shared libraries in the users workspace. It might be the case that a system-wide installation is needed (multiple users want to use the simulation) or that a single user wants to use the simulation in multiple machines (using a network file system for example). **ONLY** in these and similar cases, use the following:
 
-Instead of using the install.sh script, use the following command (might need administrator privilages):
+Instead of using the install.sh script, use the below command. If administrator privileges are needed use sudo:
 
 ```
 catkin_make install -DCMAKE_INSTALL_PREFIX=/PATH/TO/INSTALL/
