@@ -9,12 +9,11 @@ Clone the repository: https://github.com/ITAM-Robotica/ek-ssl.git
 
 Compile and source the repository:
 
-``
-cd ek-ssl
-catkin_make
-source devel/setup.bash
-roscore
-``
+    cd ek-ssl
+    catkin_make
+    source devel/setup.bash
+    roscore
+
 
 Run the vision_receiver:
 
