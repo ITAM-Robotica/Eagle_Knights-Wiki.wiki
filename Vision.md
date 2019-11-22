@@ -8,6 +8,7 @@ To use the vision, go to the directory /opt/ssl-vision/ and there should be some
 Clone the repository: https://github.com/ITAM-Robotica/ek-ssl.git 
 
 Compile and source the repository:
+
 ``
 cd ek-ssl
 catkin_make
@@ -16,14 +17,17 @@ roscore
 ``
 
 Run the vision_receiver:
+
 ``
 rosrun vision_receiver vision_receiver_node
 ``
 
 Now, there should be some topics showing the information provided by the vision:
+
 ``
 rostopic list
 rostopic echo -n1 /.../
 ``
+
 (Add an example of the output of each command.
 
