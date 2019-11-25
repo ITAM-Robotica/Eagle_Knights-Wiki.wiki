@@ -2,7 +2,11 @@ To setup the vision, check the SSL Vision docs. We have usually used the softwar
 
 Check that the cables are properly connected and the computer has access to the network (network access is necessary if publishing poses to other computers is required).
 
-To use the vision, go to the directory /opt/ssl-vision/ and there should be some executables. Run _executable-name-here_.
+To use the vision:
+```
+$ cd /opt/ssl-vision/
+$ ./bin/vision
+```
 
 ## ROS Integration
 Clone the repository: https://github.com/ITAM-Robotica/ek-ssl.git 
@@ -29,4 +33,3 @@ rostopic echo -n1 /.../
 ``
 
 (Add an example of the output of each command.
-
