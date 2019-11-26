@@ -8,7 +8,11 @@ $ cd /opt/ssl-vision/
 $ ./bin/vision
 ```
 
-On the left panner, open "Camera 0 -> Image Capture -> start capture" and click on the "Start" button. The image should appear on the right pannel, "Camera 0" tab.
+On the left panel at "Vision System -> RoboCup SSL Multi-Cam -> Camera 0 -> Image Capture ":
+* At " -> Capture Control -> start capture". 
+** Click on the "Start" button. 
+** The camera image should appear on "Camera 0" tab.
+* At " -> DC13954 "
 
 ## ROS Integration
 Clone the repository: https://github.com/ITAM-Robotica/ek-ssl.git 
