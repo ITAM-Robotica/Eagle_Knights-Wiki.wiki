@@ -7,9 +7,10 @@ $ cd /opt/ssl-vision/
 $ ./bin/vision
 ```
 
-On the left pannel, 
-* open "Camera 0 -> Image Capture -> start capture"
-* click on the "Start" button. The image should appear on the right pannel, "Camera 0" tab.
+On the left panel, open the dropdown menu: "Vision System -> RoboCup SSL Multi-Cam" 
+* At "Camera 0 -> Image Capture -> start capture"
+** click on the "Start" button. 
+** the image should appear on the right pannel, "Camera 0" tab.
 
 
 ### Setting up of the vision system
