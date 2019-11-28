@@ -21,11 +21,16 @@ We use the software from 2011/2012 (Someone should look if we should change to a
 
 When setting up the system, consider the following:
 * We use the 2-camera setup although we only have camera 0 since we only have a half of the field
-* The size of the field is smaller than the official for the RoboCup (even for 2014 which was 4m x 6m:
-** width: 3510 mm
-** length: 5400 mm (although our only half is 2700mm)
-* The other parameters are to scale, although they should only be relevant for SSL games. Other applications do not really use them.
-* the half of the field we have should have negative x coordinates
+* At "Vision System -> RoboCup SSL Multi-Cam -> Global -> Field Configuration"
+** The size of our artificial grass field is smaller than the official one:
+*** width: 3530 mm
+*** length: 5400 mm (we only one half with 2700mm in lenght)
+* We use one camera (camera 0), although we can use 2 for a whole field
+** the coordinates of the corners of the half of the field we have are:
+*** upper left: -2700, 1765
+*** upper center: 0, 1765
+*** lower center: 0, -1765
+*** lower right: -2700, -1765
 
 ## ROS Integration
 Clone the repository: https://github.com/ITAM-Robotica/ek-ssl.git 
