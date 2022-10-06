@@ -41,7 +41,7 @@ The plugin is a library that enables communication between ROS nodes and Gazebo
 Execute the installation script (make it executable first):
 
 ```
-chmod +x install.sh 
+    chmod +x install.sh 
     ./install.sh
 ```
 
