@@ -31,10 +31,10 @@ to
 ---
 
 Close gazebo. Now, check if gazebo can open with ROS
-
+```
     roscore
     rosrun gazebo_ros gazebo
-
+```
 
 # Plugin setup
 The plugin is a library that enables communication between ROS nodes and Gazebo
