@@ -24,8 +24,7 @@ When running the simulation, the following error message is shown:
     libcurl: (6) Cound not resolve host: api.ignitionfuel.org
 
 This is fixed by changing a line in ~/.ignition/fuel/config.yaml:
-* `url: https://api.ignitionfuel.org`
-to
+* `url: https://api.ignitionfuel.org` to
 * `url: https://api.ignitionrobotics.org`
 
 ---
@@ -41,7 +40,7 @@ The plugin is a library that enables communication between ROS nodes and Gazebo
 
 Execute the installation script (make it executable first):
 
-    chmod +x install.sh 
+chmod +x install.sh 
     ./install.sh
 
 
