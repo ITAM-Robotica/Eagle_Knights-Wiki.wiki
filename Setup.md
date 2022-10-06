@@ -40,9 +40,10 @@ The plugin is a library that enables communication between ROS nodes and Gazebo
 
 Execute the installation script (make it executable first):
 
+```
 chmod +x install.sh 
     ./install.sh
-
+```
 
 # ROS
 Go into autonomos_gazebo_simulation/launch/ dir and open any of the launchfile examples. Copy the file in your own ros project and start using the simulator.
