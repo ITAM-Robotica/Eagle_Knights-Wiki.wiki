@@ -1,4 +1,4 @@
-This is a simulator of the (AutoNOMOS Car)[https://github.com/AutoModelCar/AutoModelCarWiki/wiki] developed by Raúl Rojas at Freie Universität Berlin
+This is a simulator of the [AutoNOMOS Car](https://github.com/AutoModelCar/AutoModelCarWiki/wiki) developed by Raúl Rojas at Freie Universität Berlin
 
 # Execute the simulation
 
